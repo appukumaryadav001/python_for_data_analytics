@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Customer_Name,City,Product,Quantity,Price,Payment_Type
+ORD201,2026-12-01,  rahul sharma,Delhi,Laptop,1,55000,UPI
+ORD202,2026-12-01,SNEHA Patil  ,Pune,Mobile,2,18000,Credit Card
+ORD203,2026-12-02,amit VERMA,Delhi,Tablet,1,22000,Cash
+ORD204,2026-12-02,   KARAN Gupta,Chennai,Laptop,1,56000,upi
+ORD205,2026-12-03,priya Singh,Pune,Earphones,3,1500,UPI
+ORD206,2026-12-03,  rahul Jain ,Mumbai,Mobile,1,19000,Debit Card
+ORD207,2026-12-04,anita Desai,Delhi,Tablet,2,23000,UPI
+ORD208,2026-12-04,manoj Yadav ,Chennai,Laptop,1,57000,Credit Card
+ORD209,2026-12-05,  Pooja Gupta,Jaipur,Smart Watch,2,4500,Cash
+ORD210,2026-12-05,VIKAS Kumar,Patna,Keyboard,1,2200,upi
+ORD211,2026-12-06,Neha Singh  ,Lucknow,Monitor,1,12500,Debit Card
+ORD212,2026-12-06,   ,Mumbai,Mouse,2,750,Cash
+ORD213,2026-12-07,deepak Mishra,Patna,Printer,1,8500,UPI
+ORD214,2026-12-07,RITU Kumari,Jaipur,USB Cable,4,300,Credit Card
+ORD215,2026-12-08,  arjun Mehta,Noida,Laptop Bag,2,1200,Cash
