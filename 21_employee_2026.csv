@@ -1,0 +1,11 @@
+Employee_ID,Employee_Name,Department,City,Salary,Joining_Year
+EMP101,Amit Kumar,IT,Patna,62000,2021
+EMP103,Rahul Verma,Finance,Mumbai,68000,2020
+EMP104,Neha Sharma,IT,Bangalore,80000,2019
+EMP106,Anjali Gupta,Marketing,Bangalore,56000,2022
+EMP107,Rohan Das,IT,Delhi,75000,2021
+EMP111,Karan Mehta,IT,Pune,65000,2026
+EMP112,Divya Nair,HR,Mumbai,52000,2026
+EMP113,Saurabh Mishra,Finance,Patna,58000,2026
+EMP114,Ritu Chauhan,Sales,Delhi,46000,2026
+EMP115,Deepak Jha,Marketing,Patna,54000,2026
