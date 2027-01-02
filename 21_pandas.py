@@ -215,3 +215,18 @@ df2 = pd.read_csv("21_department_details.csv")
 
 # print(count_dept)
 # print(df.describe())
+
+## sort by salary descending
+# sortedSalary = df.sort_values(["Salary"],ascending=False)
+
+# print(sortedSalary.to_string())
+
+## usign isin()
+
+# IT_and_Finance = df[df["Department"].isin(["IT","Finance"])]
+
+# print(IT_and_Finance.to_string())
+
+# salary_stats = df.groupby("Department")["Salary"].agg(["min","max","mean","count"])
+
+# print(salary_stats.to_string())
